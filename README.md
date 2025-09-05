@@ -1,2 +1,2 @@
 # calculator
-How to create a calculator
+How to create a responsive calculator
